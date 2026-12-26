@@ -8,7 +8,7 @@ Personal portfolio and resume site — full-stack AI engineer, MS CS @ ASU. Buil
 
 ## About Me
 
-I'm a **full-stack AI engineer** pursuing an MS in Computer Science at **Arizona State University**, focused on building end-to-end intelligent systems — from scalable cloud backends to LLM-powered applications.
+Founding Engineer at Casuro AI in San Francisco, building the mates runtime and the Younie platform. MS in Computer Science, Arizona State University, 2026.
 
 - **Currently** building production features at **PRIVV** — invoice automation , and AI companion, having high-reliability microservices with 99.9% uptime.
 - **Previously** engineered data pipelines processing 50M+ events/day at **Alcon**.
