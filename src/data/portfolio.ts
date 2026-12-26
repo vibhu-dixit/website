@@ -1,5 +1,5 @@
 export const aboutParagraphs = [
-  "Full-Stack Software Engineer with focus on high-velocity product delivery. Experienced in building end-to-end AI applications, pursuing an MS in Computer Science at Arizona State University.",
+  "Founding Engineer at Casuro AI in San Francisco, building the mates runtime and the Younie platform. MS in Computer Science, Arizona State University, 2026.",
   "Proven track record of operating autonomously and deploying production-ready integrations — from AWS Textract invoicing and agentic reporting at PRIVV to high-availability Airflow ETL pipelines processing 50M+ events daily at Alcon.",
 ];
 
@@ -10,7 +10,7 @@ export const experiences = [
     period: "Aug 2026 – Present",
     points: [
       "Built AI Mate communication across Slack and phone, including direct Slack connections, streamed voice responses, caller verification, and agent-to-agent messaging.",
-      "Developed reusable deliverables workspaces and AI candidate evaluation tools, with configurable candidate profiles and leaderboards that compare ratings with run cost.",
+      "Built episode benchmarking that rebuilds a workflow as a sealed simulated workday, where humans and agents play the same day and blind judges compare trajectories, rated with cost per result.",
       "Built Younie's conversational VC avatar platform, adding public video sharing, RSVP and admin workflows, and scheduled investor conversation digests.",
       "Worked with Convex as a backend and the Flue framework, alongside Lemonslice, FishAudio, and Agora RTC for conversational experiences.",
     ],
@@ -38,6 +38,19 @@ export const experiences = [
 ];
 
 export const projects = [
+  {
+    title: "lybrary",
+    subtitle: "Structure-Aware Semantic Memory Layer for AI Coding Agents",
+    period: "2026",
+    tech: ["Python", "MCP", "SQLite", "tree-sitter"],
+    tags: ["AI/ML", "Backend", "Open Source"],
+    points: [
+      "Structure-aware semantic memory layer for AI coding agents.",
+      "Open-source (MIT), 1,000+ PyPI downloads.",
+    ],
+    github: "https://github.com/vibhu-dixit/lybrary",
+    pypi: "https://pypi.org/project/lybrary/",
+  },
   {
   title: "Hotel Booking AI Agent",
   subtitle: "Multi-Channel AI Concierge for Trip Intent → Hotel Discovery & Booking",
